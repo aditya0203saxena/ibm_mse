@@ -20,7 +20,7 @@ The Online Quiz Application is a simple and interactive web-based quiz platform 
 
 ## Project Structure
 ```text
-Online-Quiz-Application/
+ibm_mse/
 │
 ├── index.html
 ├── style.css
@@ -44,7 +44,7 @@ The main objective of this project is to understand the practical implementation
 
 ## Developed By
 **Aditya Anand Saxena**  
-B.Tech – CSE, 1st Year
+B.Tech – CS, 1st Year
 
 ---
 
